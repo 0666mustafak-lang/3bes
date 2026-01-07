@@ -1,4 +1,4 @@
-[9:33 ص، 2026/1/7] ً: import asyncio
+import asyncio
 import random
 import string
 import re
@@ -143,5 +143,6 @@ async def update_status(s):
         f"⏳ المتبقي: {eta}\n"
         f"⏱️ التأخير: {s['delay']} ث"
     )
+
 
 bot.run_until_disconnected()
